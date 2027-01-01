@@ -1,9 +1,10 @@
 name: Actualizar precios Xbox
 
 on:
-  schedule:
-    - cron: '0 */4 * * *'      # cada 4 horas: pesca juegos nuevos y refresca precios
-  workflow_dispatch:          # boton para correrlo a mano
+  # PAUSADO: cron desactivado para detener ejecuciones automaticas en GitHub Actions
+  # schedule:
+  #   - cron: '0 */4 * * *'
+  workflow_dispatch:          # solo ejecucion manual si se reactiva en el futuro
 
 permissions:
   contents: write             # para commitear los datos

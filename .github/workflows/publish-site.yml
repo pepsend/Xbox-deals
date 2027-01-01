@@ -1,12 +1,13 @@
 name: Publicar sitio
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'public/**'
-      - '.github/workflows/publish-site.yml'
-  workflow_dispatch:
+  # PAUSADO: despliegue automatico por push desactivado
+  # push:
+  #   branches: [main]
+  #   paths:
+  #     - 'public/**'
+  #     - '.github/workflows/publish-site.yml'
+  workflow_dispatch:          # solo ejecucion manual si se reactiva en el futuro
 
 concurrency:
   group: publish-site
